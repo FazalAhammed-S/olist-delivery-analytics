@@ -23,3 +23,8 @@ models:
         data_tests: [unique, not_null]
       - name: customer_unique_id
         data_tests: [not_null]
+  
+  - name: seller_performance
+    columns:
+      - name: seller_id
+        data_tests: [unique, not_null]
