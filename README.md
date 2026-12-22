@@ -148,6 +148,6 @@ Credentials go in a `.env` file (never committed). Snowflake uses key-pair authe
 
 ## 👤 Author
 
-**Your Name** · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [Email](mailto:you@example.com)
+**Fazal Ahammed S** · [LinkedIn](www.linkedin.com/in/fazal-ahammed-s) · [Email](fazalahammed.s18@gmail.com)
 
 *Dataset: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, CC BY-NC-SA 4.0).*
